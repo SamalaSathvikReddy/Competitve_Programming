@@ -4,10 +4,10 @@
 using namespace __gnu_pbds;
 
 template<typename T>
-using ordered_set = tree<T, null_type, less<T>, rb_tree_tag, tree_ordered_statistics_node_update>;
+using ordered_set = tree<T, null_type, less<T>, rb_tree_tag, tree_order_statistics_node_update>;
 
 template<typename T>
-using ordered_multiset = tree<T, null_type, less_equall<T>, rb_tree_tag, tree_order_statistics_node_update>;
+using ordered_multiset = tree<T, null_type, less_equal<T>, rb_tree_tag, tree_order_statistics_node_update>;
 
 template<typename Key, typename Value>
 using ordered_map = tree<Key, Value, less<Key>, rb_tree_tag, tree_order_statistics_node_update>;
